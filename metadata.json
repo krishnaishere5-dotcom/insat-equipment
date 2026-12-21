@@ -1,0 +1,6 @@
+{
+  "name": "Insat Equipment",
+  "description": "Authorised dealer catalog for projectors, displays and monitors, TVs and screens, interactive panels, audio and conferencing speakers, printers, and copiers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
