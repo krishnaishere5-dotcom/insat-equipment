@@ -374,7 +374,7 @@ export function ContactView({
                 Sales Desk &amp; Enquiries
               </h2>
               <p className="mt-2 text-sm leading-relaxed text-[#4B5260]">
-                Call or email us directly to verify stock, request bulk quotations, or
+                {COMPANY_INFO.tagline}. Call or email us directly to verify stock, request bulk quotations, or
                 discuss commercial warranty terms.
               </p>
 
@@ -426,6 +426,8 @@ export function ContactView({
                       {COMPANY_INFO.name}
                       <br />
                       {COMPANY_INFO.addressLine1}
+                      <br />
+{COMPANY_INFO.addressLine2}
                     </dd>
                   </div>
                 </div>
