@@ -5,12 +5,13 @@ export const BRAND_LOGO = '/assets/aistudio/Untitled_design_9__050ee96e.png';
 export const COMPANY_INFO = {
   name: 'Insat Equipment India Pvt Ltd',
   shortName: 'Insat Equipment',
-  phoneDisplay: '9999455933',
-  phoneHref: 'tel:+919999455933',
-  email: 'krishnarana4690@gmail.com',
-  emailHref: 'mailto:krishnarana4690@gmail.com',
-  addressLine1: 'Address available on enquiry',
-  addressLine2: 'India (updated showroom details coming soon)',
+  tagline: 'Committed to deliver Quality products and services at the best price',
+  phoneDisplay: '+011 4200 4600',
+  phoneHref: 'tel:+911142004600',
+  email: 'rana.insat@gmail.com',
+  emailHref: 'mailto:rana.insat@gmail.com',
+  addressLine1: 'A 42, FIEE Complex, Block A, Okhla Phase II,',
+  addressLine2: 'Okhla Industrial Estate, New Delhi, Delhi 110020, India',
   hours: 'Monday – Saturday: 10:00 AM – 6:30 PM IST',
 };
 
