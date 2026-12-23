@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { ArrowRight, Building2 } from 'lucide-react';
-import { BRANDS, CATEGORIES, HERO_IMAGE, PRODUCTS } from '../data/catalog';
+import { BRANDS, CATEGORIES, COMPANY_INFO, HERO_IMAGE, PRODUCTS } from '../data/catalog';
 import type { AppView, BrandName, Product } from '../types';
 import { ProductCard } from './ProductCard';
 
@@ -254,9 +254,28 @@ export function HomeView({
           </div>
 
           <div className="mt-12 flex flex-col items-start justify-between gap-4 border-t border-[#E5E7EB] pt-8 sm:flex-row sm:items-center">
-            <p className="text-sm text-[#4B5260]">
-              Need pricing for an office setup, conference room, or classroom rollout?
-            </p>
+            <div className="space-y-1">
+  <p className="text-sm font-medium text-[#111318]">
+    {COMPANY_INFO.tagline}.
+  </p>
+  <p className="text-xs text-[#6B7280]">
+    Call{' '}
+    <a
+      href={COMPANY_INFO.phoneHref}
+      className="font-mono text-[#0071C1] hover:underline tabular-nums"
+    >
+      {COMPANY_INFO.phoneDisplay}
+    </a>{' '}
+    or email{' '}
+    <a
+      href={COMPANY_INFO.emailHref}
+      className="text-[#0071C1] hover:underline"
+    >
+      {COMPANY_INFO.email}
+    </a>{' '}
+    for office, conference room, or classroom quotes.
+  </p>
+</div>
             <button
               type="button"
               onClick={() => onNavigate('contact')}
