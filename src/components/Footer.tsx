@@ -29,6 +29,9 @@ export function Footer({ onNavigate, onSelectBrand }: FooterProps) {
               screens, interactive panels, audio and conferencing speakers, printers, and
               copiers.
             </p>
+            <p className="mt-3 max-w-[40ch] text-xs font-medium text-[#CBD5E1]">
+  {COMPANY_INFO.tagline}.
+</p>
           </div>
 
           <div className="md:col-span-2">
@@ -109,6 +112,11 @@ export function Footer({ onNavigate, onSelectBrand }: FooterProps) {
                   {COMPANY_INFO.email}
                 </a>
               </p>
+              <p className="leading-relaxed">
+  {COMPANY_INFO.addressLine1}
+  <br />
+  {COMPANY_INFO.addressLine2}
+</p>
               <p>{COMPANY_INFO.hours}</p>
             </div>
           </div>
